@@ -1,0 +1,15 @@
+**/bin
+**/obj
+**/node_modules
+frontend/dist
+frontend/android
+.git
+.gitignore
+.vscode
+**/*.user
+**/*.suo
+README.md
+
+backup-*/
+.env
+backend/wwwroot

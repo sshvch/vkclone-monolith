@@ -1,0 +1,29 @@
+# .NET
+bin/
+obj/
+*.user
+*.suo
+.vs/
+
+# Node
+node_modules/
+dist/
+
+# Сгенерированный проект Android (собирается через Capacitor)
+frontend/android/
+
+# Локальные настройки и секреты
+.env
+.env.local
+
+# Собранный фронтенд для локального запуска монолита
+backend/wwwroot/
+
+# IDE
+.idea/
+.vscode/
+
+# macOS
+.DS_Store
+
+backup-*/

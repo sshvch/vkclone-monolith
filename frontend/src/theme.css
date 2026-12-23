@@ -1,0 +1,28 @@
+:root {
+  --ink: #172742;
+  --accent: #315de4;
+  --tint: #edf2ff;
+  --edge: #e2e8f2;
+  --muted: #5e7089;
+}
+.profile-page, .auth-container {
+  color: var(--ink);
+  background: radial-gradient(ellipse at 12% 0, #e3edff, transparent 42rem), #f4f6fb;
+}
+.topbar__logo, .auth-logo { background: linear-gradient(135deg,#308aff,#4844db); box-shadow: 0 4px 12px #345ade33; }
+.topbar__title, .page-head h1, .card__title, .auth-card h2 { color: var(--ink); letter-spacing: -.025em; }
+.page-head h1 { font-size: 25px; font-weight: 720; }
+.auth-card, .hero, .card, .side-nav, .post-card, .post-form, .chat-thread, .chat-friends {
+  border-radius: 18px;
+  border: 1px solid var(--edge);
+  box-shadow: 0 4px 16px #19386808;
+}
+.side-nav__item_active, .tab_active, .chat-friend_active, .topbar__logout { background: var(--tint); color: var(--accent); }
+.post-form textarea, .chat-form input { border: 1px solid transparent; border-radius: 12px; background: #f4f6fb; color: var(--ink); }
+.post-form textarea:focus, .chat-form input:focus { border-color: var(--accent); background: white; }
+button:focus-visible { outline: 3px solid #79abff; outline-offset: 2px; }
+.post-form button[type=submit], .chat-form button[type=submit], .auth-form button {
+  background: var(--accent); border-radius: 12px; align-self: center;
+}
+.auth-form button { width: 100%; }
+.page-head > .btn-friend { flex: none; padding-inline: 16px; background: white; color: var(--accent); }

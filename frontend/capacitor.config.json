@@ -1,0 +1,9 @@
+{
+  "appId": "com.vkclone.app",
+  "appName": "VK Clone",
+  "webDir": "dist",
+  "server": {
+    "androidScheme": "http",
+    "cleartext": true
+  }
+}

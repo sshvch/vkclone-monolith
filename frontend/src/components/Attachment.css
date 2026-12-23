@@ -1,0 +1,19 @@
+.compose-actions, .picker, .attachment button, .pick { display: flex; align-items: center; gap: 10px; }
+.compose-actions { justify-content: space-between; flex-wrap: wrap; }
+.compose-actions button[type=submit] { margin-left: auto; }
+.picker { min-width: 0; max-width: 100%; }
+.picker-full { flex: 1 1 200px; background: #f4f7fc; border-radius: 12px; padding: 4px; }
+.picker span, .attachment span { min-width: 0; flex: 1; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; font-size: 14px; }
+.picker small, .attachment small { display: block; color: var(--muted); font-weight: 400; }
+.picker .pick, .picker .pick:hover:not(:disabled) {
+  color: var(--accent); background: var(--tint); padding: 10px; border-radius: 11px; min-height: 42px; align-self: center;
+}
+.picker .pick:hover:not(:disabled) { background: #dbe6ff; }
+.pick img { width: 36px; height: 36px; object-fit: cover; border-radius: 7px; }
+.picker-full .pick:first-of-type { padding: 4px; }
+.attachment { min-width: 0; }
+.attachment button { width: 100%; border: 0; text-align: left; background: #f6f9ff; color: var(--ink); border-radius: 10px; padding: 9px; cursor: pointer; }
+.attachment b { background: #dce7ff; color: var(--accent); border-radius: 50%; padding: 2px 10px; font-size: 21px; }
+.chat-photo { max-height: 320px; border-radius: 10px; margin-bottom: 6px; object-fit: contain; }
+.photo-loading { padding: 28px 8px; text-align: center; }
+.attachment + p { margin-top: 6px; }

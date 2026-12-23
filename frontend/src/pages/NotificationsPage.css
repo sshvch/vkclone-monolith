@@ -1,0 +1,63 @@
+.request-list {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.request-item {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 14px 16px;
+  border-radius: 12px;
+  background: #fff;
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.08);
+}
+
+.request-item__info {
+  flex: 1;
+  min-width: 0;
+  overflow-wrap: anywhere;
+}
+
+.request-item__name {
+  font-size: 15px;
+  font-weight: 600;
+}
+
+.request-item__date {
+  font-size: 12px;
+  color: #939aa3;
+}
+
+.request-item__actions {
+  display: flex;
+  gap: 8px;
+  flex-wrap: wrap;
+}
+
+.request-item__actions .btn-friend {
+  flex: 0 0 auto;
+}
+
+.badge-read {
+  color: #4bb34b;
+  font-size: 12px;
+  font-weight: 600;
+}
+
+@media (max-width: 760px) {
+  .request-item {
+    flex-wrap: wrap;
+  }
+
+  .request-item__actions {
+    width: 100%;
+  }
+
+}
+
+.request-item[data-unread="true"] { box-shadow: inset 3px 0 var(--accent); }
+.like-heart { color: #df365b; }
+.like-preview { font-size: 14px; color: var(--ink); margin: 3px 0; }
+.request-item__actions:empty { display: none; }
